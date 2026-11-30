@@ -75,7 +75,7 @@ class SNPSystem:
 
                 if Config.MODE == "generative":
                     print("Spike fired at time step", self.output[0], "and time step", self.output[1], ". The output is", self.output[1] - self.output[0])
-                np.save("/tmp/charge_map_snp.npy", self.charge_map_prediction)
+                # np.save("/tmp/charge_map_snp.npy", self.charge_map_prediction)
                 return
 
     def tick(self):
