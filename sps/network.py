@@ -42,8 +42,8 @@ def train_SNPS(x_train, y_train):
     snps.start()
     pooling = snps.pooling_image.T
 
-    np.save("/tmp/pooling_snp.npy", pooling)
-    print("saved to /tmp/pooling_snp.npy")
+    # np.save("/tmp/pooling_snp.npy", pooling)
+    # print("saved to /tmp/pooling_snp.npy")
 
     return train_external_models(pooling, y_train)
 
