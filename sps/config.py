@@ -12,8 +12,8 @@ class Config:
     QUANTIZATION = True
     WHITE_HOLE= True #if true all the internal spikes are deleted after firing
 
-    TRAIN_SIZE = 3000 #number of images for the train phase
-    TEST_SIZE = 1000 #number of images for the test phase
+    TRAIN_SIZE = 1000 #number of images for the train phase
+    TEST_SIZE = 500 #number of images for the test phase
 
     #LAYER 1 - INPUT IMAGE
     NEURONS_L1 = int(IMG_SHAPE ** 2) #number of neurons for layer 1 (pixels in the image)
